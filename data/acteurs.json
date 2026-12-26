@@ -1,0 +1,35 @@
+[
+    {
+        "id": "ACT-1001",
+        "date_inscription": "26\/12\/2026",
+        "nom": "Mamadou Ndiaye",
+        "structure": "Ferme Avicole Keur Moussa",
+        "role": "Producteur \/ Éleveur",
+        "telephone": "77 610 44 55",
+        "zone": "Mbour - Route de Thiès",
+        "specialite": "Aviculture (Poulets de chair et œufs)",
+        "verifie": true
+    },
+    {
+        "id": "ACT-1002",
+        "date_inscription": "26\/12\/2026",
+        "nom": "Fatou Sarr",
+        "structure": "Hôtel Les Filaos Saly (Approvisionnement)",
+        "role": "Acheteur Pro",
+        "telephone": "77 330 99 00",
+        "zone": "Saly Portudal",
+        "specialite": "Achat hebdomadaire légumes frais, volaille et œufs",
+        "verifie": true
+    },
+    {
+        "id": "ACT-1003",
+        "date_inscription": "26\/12\/2026",
+        "nom": "Cheikh Tidiane Fall",
+        "structure": "Transport Express Petite-Côte",
+        "role": "Transporteur",
+        "telephone": "77 720 15 15",
+        "zone": "Mbour \/ Saly \/ Joal",
+        "specialite": "Pick-up 1.5 Tonne & Bétaillère",
+        "verifie": true
+    }
+]
